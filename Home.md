@@ -1,2 +1,2 @@
-- [Start with docker](https://github.com/S03D4-164/SysmonSearch/wiki/docker)
-- [Create collection](https://github.com/S03D4-164/SysmonSearch/wiki/collection)
+- [Start with docker](https://github.com/S03D4-164/SysmonSearch/wiki/start-with-docker)
+- [Create collection](https://github.com/S03D4-164/SysmonSearch/wiki/create-collection)
