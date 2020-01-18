@@ -1,0 +1,1 @@
+[Start with docker](https://github.com/S03D4-164/SysmonSearch/wiki/docker)
