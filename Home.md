@@ -1,2 +1,3 @@
 - [Start with docker](https://github.com/S03D4-164/SysmonSearch/wiki/start-with-docker)
+- [Setup client](https://github.com/S03D4-164/SysmonSearch/wiki/setup-client)
 - [Create collection](https://github.com/S03D4-164/SysmonSearch/wiki/create-collection)
