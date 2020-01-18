@@ -1,11 +1,8 @@
-# Start with docker
-
-
-## Requirements
+# Requirements
 
 - docker-compose
 
-## Init
+# Init
 
 Clone the SysmonSearch repository and go to the docker directory.
 
@@ -13,25 +10,25 @@ Clone the SysmonSearch repository and go to the docker directory.
 cd SysmonSearch/docker
 ```
 
-## Start Each Containers
+# Start Each Containers
 
 You need to build docker containers for the first time.
 
-### elasticsearch
+## elasticsearch
 
 ```bash
 docker-compose up elasticsearch
 curl localhost:9200
 ```
 
-### kibana
+## kibana
 
 ```bash
 docker-compose up kibana
 ```
 Open localhost:5601 in web browser.
 
-### stixioc-import-server
+## stixioc-import-server
 
 ```bash
 docker-compose up stixioc-import-server
@@ -39,7 +36,7 @@ docker-compose up stixioc-import-server
 
 ---
 
-## Start All Containers
+# Start All Containers
 
 You can start all containers at once.
 
