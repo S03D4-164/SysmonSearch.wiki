@@ -1,5 +1,0 @@
-# Create Collection
-
-## Manual
-
-## Cron
