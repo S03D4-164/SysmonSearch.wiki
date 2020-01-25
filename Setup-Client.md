@@ -25,7 +25,7 @@ winlogbeat.event_logs:
 
 winlogbeat.shutdown_timeout: 30s 
 
-output.elasticsearch.hosts: ['http://localhost:9200'] # please change hostname for your environment.
+output.elasticsearch.hosts: ['<Your Elasticsearch IP address>:9200']
 ```
 
 And execute winlogbeat with the option indicates the config file and the evtx file.
