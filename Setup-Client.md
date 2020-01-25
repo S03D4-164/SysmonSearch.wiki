@@ -1,3 +1,5 @@
+You need to install Sysmon and Winlogbeat on the Windows client to submit sysmon log to the Elastic Stack.
+
 # Sysmon
 
 Download Sysmon from Windows Sysinternals and install it.
