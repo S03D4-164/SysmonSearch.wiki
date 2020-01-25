@@ -4,10 +4,11 @@
 
 # Init
 
-Clone the SysmonSearch repository and go to the docker directory.
+Clone the SysmonSearch repository and execute setup script in the docker directory.
 
 ```bash
-cd SysmonSearch/docker
+$ cd SysmonSearch/docker
+$ sh ./setup.sh
 ```
 
 # Start Each Containers
@@ -17,16 +18,19 @@ You need to build docker containers for the first time.
 ## elasticsearch
 
 ```bash
-docker-compose up elasticsearch
-curl localhost:9200
+$ docker-compose up elasticsearch
+
+// Wait a while and check if elasticsearch is ready
+$ curl localhost:9200
 ```
 
 ## kibana
 
 ```bash
 docker-compose up kibana
+
+//First time setup takes long time. if server becomes ready, open localhost:5601 in web browser.
 ```
-Open localhost:5601 in web browser.
 
 ## stixioc-import-server
 
