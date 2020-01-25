@@ -16,7 +16,7 @@ You can install Winlogbeat as a service, but you can also execute it from comman
 
 ## Process evtx file
 
-If you would like to process archived evtx files, create winlogbeat config file as follows:
+If you would like to process archived evtx files, create the winlogbeat config file as follows:
 
 ```
 winlogbeat.event_logs:
@@ -29,9 +29,10 @@ output.elasticsearch.hosts: ['<Your Elasticsearch IP address>:9200']
 ```
 
 And execute winlogbeat with the option indicates the config file and the evtx file.
+
 `.\winlogbeat.exe -e -c .\winlogbeat-evtx.yml -E EVTX_FILE=c:\your_sysmon_log.evtx`
 
-## Run Winlogbeat for realtime process
+## Run Winlogbeat for realtime monitoring
 
 Edit the Winlogbeat config file to monitor sysmon log. 
 
@@ -55,5 +56,5 @@ output.elasticsearch:
 
 Then, execute winlogbeat from command prompt
 
-> winlogbeat.exe -e -c winlogbeat.yml
+> .\winlogbeat.exe -e -c .\winlogbeat.yml
 
