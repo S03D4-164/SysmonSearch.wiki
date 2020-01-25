@@ -56,5 +56,5 @@ output.elasticsearch:
 
 Then, execute winlogbeat from command prompt
 
-> .\winlogbeat.exe -e -c .\winlogbeat.yml
+`.\winlogbeat.exe -e -c .\winlogbeat.yml`
 
