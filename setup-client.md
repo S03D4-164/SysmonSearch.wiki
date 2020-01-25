@@ -1,8 +1,8 @@
 # Sysmon
 
-Download Sysmon from windows Sysinternals and install it.
+Download Sysmon from Windows Sysinternals and install it.
 
-We recommend to generate config file using sysmon-modular and install sysmon with it.
+We recommend to generate the config file using **sysmon-modular**, and install sysmon with the generated config.
 
 https://github.com/olafhartong/sysmon-modular
 
@@ -14,7 +14,7 @@ You can install Winlogbeat as a service, but you can also execute it from comman
 
 ## Process evtx file
 
-If you would like to process evtx files, create winlogbeat config file as follows.
+If you would like to process archived evtx files, create winlogbeat config file as follows:
 
 ```
 winlogbeat.event_logs:
@@ -26,17 +26,17 @@ winlogbeat.shutdown_timeout: 30s
 output.elasticsearch.hosts: ['http://localhost:9200'] # please change hostname for your environment.
 ```
 
-And execute winlogbeat with the option for the config file and the evtx file.
+And execute winlogbeat with the option indicates the config file and the evtx file.
 `.\winlogbeat.exe -e -c .\winlogbeat-evtx.yml -E EVTX_FILE=c:\your_sysmon_log.evtx`
 
-## Run winlogbeat as a service
+## Run Winlogbeat for realtime process
 
-Edit event_logs settings to monitor sysmon log. 
+Edit the Winlogbeat config file to monitor sysmon log. 
 
 ```
 winlogbeat.event_logs:
   - name: Microsoft-Windows-Sysmon/Operational
-# If the config file has following lines, please comment out it.
+# If the config has following lines, please comment out it! We faced parse error when JavaScript processors enabled.
 #    processors:
 #      - script:
 #          lang: javascript
