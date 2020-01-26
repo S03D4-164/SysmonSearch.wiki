@@ -4,9 +4,7 @@ You need to install Sysmon and Winlogbeat on Windows clients to submit sysmon lo
 
 Download Sysmon from Windows Sysinternals and install it.
 
-We recommend to generate a config file using **sysmon-modular**, and install sysmon with the generated config.
-
-https://github.com/olafhartong/sysmon-modular
+We recommend to get SwiftOnSecurity/sysmon-config from Github repository and install Sysmon with it.
 
 # Winlogbeat
 
